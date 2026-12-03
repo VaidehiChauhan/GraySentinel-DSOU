@@ -122,13 +122,8 @@ The repository contains the following retained deliverables:
 GraySentinel/
 │
 ├── README.md
-│
-├── Documentation/
-│   ├── Day12_CISO_Executive_Report.docx
-│   └── Day12_Technical_Guided_PoC.docx
-│
-└── Evidence/
-    └── Day12_Execution_Outputs.txt
+├── Day12_CISO_Executive_Report.docx
+├── Day12_Technical_Guided_PoC.docx
 ```
 
 ### Documentation
